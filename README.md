@@ -33,6 +33,11 @@ The strongest failure signals came from **pairs of highly correlated sensors wit
 to a **mismatch between two related measurements**, not a single sensor value.
 In a real fab, I would confirm this with process engineers.
 
+## Other observations
+- The monthly fail rate shifted strongly over time: 22.2% in July (only 63 wafers),
+  9.2% in August, 2.9% in September and 6.1% in October. In a fab, a shift like this
+  would prompt a check of process or tool changes in that period.
+
 ## Lessons
 - With rare failures, single-split results can mislead. Always cross-validate.
 - Removing noisy sensors mattered more than model complexity.
@@ -41,3 +46,7 @@ In a real fab, I would confirm this with process engineers.
 
 ## Tools
 Python, pandas, SQL (SQLite), scikit-learn, matplotlib. Built in Google Colab.
+
+## How to run
+Open `secom_yield_prediction.ipynb` in Google Colab and choose Runtime → Run all.
+The data is downloaded automatically from the UCI repository.
